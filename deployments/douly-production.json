@@ -1,6 +1,6 @@
 {
-  "release_sha": "b76450465838adcaca84f97766f6178f660c1a86",
+  "release_sha": "885762b3fe54de5634292506306290612dbcaefa",
   "confirm": "DEPLOY",
-  "request_id": "chat-prod-20261219-b764504-douly-next-603",
+  "request_id": "chat-prod-pilot-20261223-885762b3",
   "authorized_via": "chat-product-owner"
 }
